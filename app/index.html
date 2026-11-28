@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nusantara Data — Official National Statistics Observatory of the Republic of Indonesia (2020–2026).">
+  <title>Nusantara Data · National Statistics Observatory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app-main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="masthead-top">
+      <div class="container masthead-inner">
+        <div class="brand">
+          <svg class="brand-crest" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+            <rect x="2" y="2" width="32" height="32" rx="6" fill="#0f2537" stroke="#0d7377" stroke-width="2"/>
+            <path d="M9 24V16M15 24V11M21 24V14M27 24V9" stroke="#f7f8fa" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="27" cy="9" r="2.2" fill="#b45309"/>
+          </svg>
+          <div>
+            <div class="brand-title">Nusantara Data · National Statistics Observatory</div>
+            <div class="brand-sub">Republic of Indonesia · Official Statistical Portal (2020–2026)</div>
+          </div>
+        </div>
+        <div class="masthead-badge" aria-label="Release cycle">
+          <span class="badge-dot"></span>
+          <span>Q3–Q4 2026 Official Release</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <div class="container nav-list">
+        <a class="nav-link" href="?view=overview" data-view="overview">Overview</a>
+        <a class="nav-link" href="?view=economy" data-view="economy">Economy &amp; Trade</a>
+        <a class="nav-link" href="?view=demographics" data-view="demographics">Demographics &amp; Labor</a>
+        <a class="nav-link" href="?view=regions" data-view="regions">Regional Atlas</a>
+        <a class="nav-link" href="?view=explorer" data-view="explorer">Data Explorer</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app-main" class="container main-content" aria-live="polite"></main>
+
+  <div id="chart-tooltip" class="chart-tooltip" role="status" aria-hidden="true"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Nusantara Data · National Statistics Observatory</div>
+        <p class="footer-note">
+          Compiled from official releases of BPS-Statistics Indonesia, Bank Indonesia, Ministry of Finance,
+          and Ministry of Energy &amp; Mineral Resources (2020–2026). All figures reflect verified national accounts.
+        </p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a class="footer-link" href="?view=overview" data-view="overview">Overview</a>
+        <a class="footer-link" href="?view=economy" data-view="economy">Economy &amp; Trade</a>
+        <a class="footer-link" href="?view=demographics" data-view="demographics">Demographics &amp; Labor</a>
+        <a class="footer-link" href="?view=regions" data-view="regions">Regional Atlas</a>
+        <a class="footer-link" href="?view=explorer" data-view="explorer">Data Explorer</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
